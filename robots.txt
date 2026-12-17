@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://class-plus.co.kr/sitemap.xml
 Sitemap: https://class-plus.co.kr/sitemap-schools.xml
+#DaumWebMasterTool:abbda38b36c552d300ea1305112d863f3a560923455d04ceaae9a7bc478a064b:NL+/hHI9BCi+CkEzk7qTug==
